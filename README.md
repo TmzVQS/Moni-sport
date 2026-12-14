@@ -16,7 +16,7 @@ Moni-sport est l'appli sport de [Moni-vie](https://github.com/TmzVQS/Monivie), q
 
 - **Enregistrer une activité au GPS** : carte en direct, chrono, distance, allure ou vitesse, dénivelé, pause automatique, écran éteint. Ensuite : carte, profil d'altitude, chaque kilomètre, **meilleurs efforts** et **records**.
 - **Capteurs Bluetooth** : cardio, cadence et vitesse vélo, puissance, foulée (Polar, Garmin, Wahoo, Decathlon…). **Zones cardio** de chaque sortie.
-- **Explorer** : itinéraires balisés (GR, PR, VTT, véloroutes) et lieux de sport (salles, street workout, skateparks, piscines, escalade…) d'OpenStreetMap. Les catégories se cochent dans une liste, et **Autour de moi** cherche dans un rayon de 1 à 100 km.
+- **Explorer** : itinéraires balisés (GR, PR, VTT, véloroutes) et lieux de sport (salles, street workout, skateparks, piscines, escalade…) d'OpenStreetMap. Les catégories se cochent dans une liste, et **Autour de moi** cherche dans un rayon de 1 à 100 km, même appli fermée ou écran verrouillé (une notification dit quand c'est fini).
 - **Débuter** : se lancer selon son niveau (jamais fait, un peu, régulier) : comment ça se passe, ce qu'il faut prévoir, quatre semaines pour progresser, sécurité, et où pratiquer près de soi.
 - **Sauvegarde** chiffrée, envoyée et lue par [DomoTech](https://github.com/TmzVQS/DomoTech) (statistiques sport sur le téléphone et l'ordinateur).
 - **Parcours** : importez les fichiers GPX, KML, KMZ, TCX, FIT ou GeoJSON de Visorando, AllTrails, Komoot, Wikiloc, Strava, Garmin…, suivez-les pendant la sortie, ou laissez Moni-sport **proposer trois boucles** depuis là où vous êtes.
